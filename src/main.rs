@@ -1,11 +1,12 @@
 #![allow(unused)]
 use bevy::prelude::*;
-
-mod core;
-
-use core::constants::BOARD_SIZE;
 use dotenvy::dotenv;
 
+mod core;
+mod plugins;
+
+use core::*;
+use plugins::*;
 
 fn main() {
     dotenv().ok();
@@ -19,6 +20,11 @@ fn main() {
             }),
             ..default()
         }))
+        .add_plugins((
+            SharedPlugin,
+            CameraPlugin,
+            BoardPlugin,
+        ))
         .run();
         info!("Bevy app is running")
 }
