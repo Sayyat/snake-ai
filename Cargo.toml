@@ -1,0 +1,14 @@
+[package]
+name = "snake"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies]
+egui = "0.36.0"
+eframe = { version = "0.36.0", features = ["persistence"] }
+log = "0.4.27"
+
+# You only need serde if you want app persistence:
+serde = { version = "1.0.229", features = ["derive"] }
+env_logger = "0.11.8"
