@@ -24,6 +24,9 @@ fn main() {
             SharedPlugin,
             CameraPlugin,
             BoardPlugin,
+            GamePlugin,
+            SnakePlugin,
+            FoodPlugin,
         ))
         .run();
         info!("Bevy app is running")
