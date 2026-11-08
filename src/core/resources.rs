@@ -42,6 +42,20 @@ impl Default for RandomSource {
     }
 }
 
+
+#[derive(Resource)]
+pub struct SnakeHead {
+    pub direction: Direection,
+}
+
+impl SnakeHead {
+    pub fn default() -> Self {
+        Self {
+            direction: Direection::Right,
+        }
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

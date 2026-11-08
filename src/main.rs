@@ -23,6 +23,7 @@ fn main() {
         .add_plugins((
             SharedPlugin,
             CameraPlugin,
+            ControlsPlugin,
             BoardPlugin,
             GamePlugin,
             SnakePlugin,

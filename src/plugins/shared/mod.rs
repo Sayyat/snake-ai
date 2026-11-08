@@ -7,6 +7,7 @@ impl Plugin for SharedPlugin {
         app
         .add_event::<GameStartEvent>()
         .insert_resource(GridSize::default())
-        .insert_resource(RandomSource::default());
+        .insert_resource(RandomSource::default())
+        .insert_resource(SnakeHead::default());
     }
 }
