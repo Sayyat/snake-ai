@@ -1,10 +1,14 @@
 [package]
 name = "snake"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 
-
 [dependencies]
-rand = "0.8"
-dotenvy = "0.15.7"
-bevy = "0.15.3"
+ab_glyph = "0.2"
+fastrand = "2"
+minifb = "0.28"
+tiny-skia = "0.11"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
